@@ -3,7 +3,7 @@ from typing import Any
 
 import pytest
 
-from ecodesign.agent import MAX_CORRECTIONS, MAX_MODEL_CALLS, Agent, Answer
+from ecodesign.agent import MAX_CORRECTIONS, MAX_MODEL_CALLS, MAX_SEARCH_CALLS, Agent, Answer
 from ecodesign.llm import Message, Reply, ToolCall
 from ecodesign.search import Searcher
 
@@ -97,7 +97,16 @@ def test_endless_searching_stops(searcher: Searcher) -> None:
     script = Script([SEARCH])
     assert not ask(searcher, script).answered
     assert len(script.requests) == MAX_MODEL_CALLS
-    assert script.tools[-1] == ["submit_answer"]
+    assert "cannot search" in script.requests[MAX_SEARCH_CALLS][-1]["content"]
+    submitting = [tools == ["submit_answer"] for tools in script.tools]
+    assert submitting == [i >= MAX_SEARCH_CALLS for i in range(MAX_MODEL_CALLS)]
+
+
+def test_a_late_answer_can_still_be_corrected(searcher: Searcher) -> None:
+    searches = [[SEARCH]] * MAX_SEARCH_CALLS
+    good = [submit("Limity maksymalne | 0,30 | 0,50")]
+    script = Script(*searches, [("submit_answer", {"answer": "0,50 W."})], good)
+    assert ask(searcher, script).answered
 
 
 def test_tool_mistakes_are_reported_to_the_model(searcher: Searcher) -> None:

@@ -34,17 +34,23 @@ everyday language. The `dev` half was used to choose the method, the `test` half
 On the `dev` half, the last step raised "in top 6" from 77% to 100%. It takes about 4 seconds per
 search on a 16-thread processor. The set is small, so treat the numbers as a guide.
 
-Answers, measured on 25 `test` questions (22 with an answer, 3 that the regulations do not cover)
-with DeepSeek V4.1 Flash:
+Answers to 25 `test` questions: 22 with an answer in the regulations and 3 without, which the
+assistant has to refuse.
 
-- All 22 answers contain the expected fact, and all 3 questions without an answer were refused.
-- That check only looks for the expected fact. Reading the answers showed one with a false addition:
-  it gave a correct limit for televisions (4 hours), then added a 20-minute limit from a regulation
-  that does not cover them. The quote was real, but the rule did not apply.
-- A question uses about 15,000 input and 1,000 output tokens.
+| Language model | Correct |
+|---|---|
+| Beam Contributor (free in the OpenCode Go plan) | 25 of 25 |
+| DeepSeek V4.1 Flash | 25 of 25 |
 
-The prompt was improved on the `dev` half only. All answers with their quotes are in
-[evals/answers.json](evals/answers.json).
+- "Correct" means that the answer contains the expected fact. It does not catch false additions.
+  Reading the answers found one from DeepSeek: after the correct limit for televisions (4 hours) it
+  added a 20-minute limit from a regulation that does not cover them.
+- With Beam, the first run gave 24 of 25: the agent ran out of steps before it could correct a
+  rejected answer. That was fixed using the `dev` questions, and the test was then repeated.
+  DeepSeek was measured before this fix.
+- Results change a little between runs. A question uses about 15,000 to 25,000 input tokens.
+
+All answers from Beam with their quotes are in [evals/answers.json](evals/answers.json).
 
 ## Run it
 

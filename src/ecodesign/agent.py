@@ -18,8 +18,10 @@ from ecodesign.chunks import Chunk
 from ecodesign.llm import ChatModel, Message, ToolCall
 from ecodesign.search import Searcher
 
-MAX_MODEL_CALLS = 8
+MAX_SEARCH_CALLS = 7
 MAX_CORRECTIONS = 2
+# Late answers can be corrected too, so submitting has its own calls.
+MAX_MODEL_CALLS = MAX_SEARCH_CALLS + MAX_CORRECTIONS + 1
 _MIN_QUOTE = 8
 
 _PROMPT = """You answer questions about EU ecodesign and energy labelling regulations.
@@ -40,6 +42,11 @@ How to work:
   without passage ids.
 - Each fact needs a citation: the passage id and a short quote copied exactly from the passage.
 - If the passages do not answer the question, submit answered=false and say what is missing."""
+
+_STOP_SEARCHING: Message = {
+    "role": "user",
+    "content": "You cannot search any more. Call submit_answer now.",
+}
 
 _NO_ANSWER: dict[Lang, str] = {
     "pl": "Nie udało się ustalić odpowiedzi, którą potwierdzałby tekst przepisów.",
@@ -185,9 +192,10 @@ class Agent:
         )
 
     def _ask_model(self, state: State) -> dict[str, Any]:
-        last = state["model_calls"] == MAX_MODEL_CALLS - 1
-        reply = self._model.complete(state["messages"], [_SUBMIT] if last else _TOOLS)
-        messages = [reply.message]
+        messages = [_STOP_SEARCHING] if state["model_calls"] == MAX_SEARCH_CALLS else []
+        tools = _TOOLS if state["model_calls"] < MAX_SEARCH_CALLS else [_SUBMIT]
+        reply = self._model.complete(state["messages"] + messages, tools)
+        messages.append(reply.message)
         if not reply.calls:
             messages.append({"role": "user", "content": "Finish by calling submit_answer."})
         return {
