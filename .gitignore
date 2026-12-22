@@ -1,0 +1,9 @@
+.venv/
+.pg/
+.pgdata/
+.env
+.cache/
+__pycache__/
+.*_cache/
+dist/
+*.egg-info/

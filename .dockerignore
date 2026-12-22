@@ -1,0 +1,7 @@
+.git
+.venv
+.pg
+.pgdata
+.cache
+.env
+**/__pycache__

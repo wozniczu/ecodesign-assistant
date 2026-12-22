@@ -1,0 +1,778 @@
+[
+  {
+    "id": "q01",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Ile watów może pobierać telewizor w trybie czuwania?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "Limity maksymalne | 0,30 | 0,50 | 2,00"
+      ]
+    ],
+    "answer": [
+      "0,5|0,50"
+    ]
+  },
+  {
+    "id": "q02",
+    "split": "test",
+    "lang": "pl",
+    "question": "Po ilu godzinach bezczynności telewizor musi się sam przełączyć w czuwanie?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "w ciągu 4 godzin od ostatniej interakcji"
+      ]
+    ],
+    "answer": [
+      "4|cztery|czterech|4,00|cztery"
+    ]
+  },
+  {
+    "id": "q03",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy przepisy o ekoprojekcie wyświetlaczy obejmują projektory?",
+    "expected": [
+      [
+        "2019/2021",
+        "Artykuł 1",
+        "b) projektorów;"
+      ]
+    ],
+    "answer": [
+      "nie"
+    ]
+  },
+  {
+    "id": "q04",
+    "split": "test",
+    "lang": "pl",
+    "question": "W ile dni producent musi dostarczyć część zamienną do telewizora?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "w terminie 15 dni roboczych"
+      ]
+    ],
+    "answer": [
+      "15"
+    ]
+  },
+  {
+    "id": "q05",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Przez ile lat producent telewizora ma udostępniać nowe oprogramowanie układowe?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "okres co najmniej ośmiu lat od wprowadzenia"
+      ]
+    ],
+    "answer": [
+      "osiem|ośmiu|8"
+    ]
+  },
+  {
+    "id": "q06",
+    "split": "test",
+    "lang": "pl",
+    "question": "Kiedy na monitorze musi być oznaczenie o zawartości kadmu?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "przekraczają 0,01 %"
+      ]
+    ],
+    "answer": [
+      "0,01"
+    ]
+  },
+  {
+    "id": "q07",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy obudowa telewizora może zawierać bromowane środki przeciwpalne?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "środków zmniejszających palność nie jest dozwolone"
+      ]
+    ],
+    "answer": [
+      "nie"
+    ]
+  },
+  {
+    "id": "q08",
+    "split": "test",
+    "lang": "pl",
+    "question": "Jaki maksymalny wskaźnik EEI ma dziś telewizor 8K?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "1 marca 2023 r. | 0,75 | 0,90 | 0,90"
+      ]
+    ],
+    "answer": [
+      "0,90|0,9"
+    ]
+  },
+  {
+    "id": "q09",
+    "split": "dev",
+    "lang": "pl",
+    "question": "W jakiej temperaturze mierzy się zużycie prądu telewizora?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK III",
+        "wynoszącej 23 °C"
+      ]
+    ],
+    "answer": [
+      "23"
+    ]
+  },
+  {
+    "id": "q10",
+    "split": "test",
+    "lang": "pl",
+    "question": "O ile można obniżyć zmierzoną moc wyświetlacza z automatyczną regulacją jasności?",
+    "expected": [
+      [
+        "2019/2021",
+        "ZAŁĄCZNIK II",
+        "10 % obniżenia wartości"
+      ],
+      [
+        "2019/2013",
+        "ZAŁĄCZNIK II",
+        "redukcji o 10 % wartości"
+      ]
+    ],
+    "answer": [
+      "10"
+    ]
+  },
+  {
+    "id": "q11",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Jaki wskaźnik efektywności musi mieć telewizor, żeby dostać klasę A?",
+    "expected": [
+      [
+        "2019/2013",
+        "ZAŁĄCZNIK II",
+        "A | EEIlabel < 0,30"
+      ]
+    ],
+    "answer": [
+      "0,30|0,3"
+    ]
+  },
+  {
+    "id": "q12",
+    "split": "test",
+    "lang": "pl",
+    "question": "Do której klasy energetycznej należy monitor o EEI równym 0,55?",
+    "expected": [
+      [
+        "2019/2013",
+        "ZAŁĄCZNIK II",
+        "D | 0,50 ≤ EEIlabel < 0,60"
+      ]
+    ],
+    "answer": [
+      "D"
+    ]
+  },
+  {
+    "id": "q13",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy sklep może pokazać etykietę telewizora na jego ekranie zamiast papierowej?",
+    "expected": [
+      [
+        "2019/2013",
+        "Artykuł 4",
+        "może zastąpić etykietę drukowaną"
+      ]
+    ],
+    "answer": [
+      "tak|może"
+    ]
+  },
+  {
+    "id": "q14",
+    "split": "test",
+    "lang": "pl",
+    "question": "Ile prądu może zużywać wyłączony toster?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK III",
+        "w trybie wyłączenia nie może przekraczać 0,50 W"
+      ]
+    ],
+    "answer": [
+      "0,5|0,50"
+    ]
+  },
+  {
+    "id": "q15",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Po ilu minutach ekspres do kawy na kapsułki musi się sam wyłączyć?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK III",
+        "maksymalnie 30 minut"
+      ]
+    ],
+    "answer": [
+      "30|trzydzieści"
+    ]
+  },
+  {
+    "id": "q16",
+    "split": "test",
+    "lang": "pl",
+    "question": "Po jakim czasie ekspres przelewowy z termosem przechodzi w czuwanie?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK III",
+        "maksymalnie pięć minut"
+      ]
+    ],
+    "answer": [
+      "5|pięć|pięciu"
+    ]
+  },
+  {
+    "id": "q17",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Jaki limit poboru mocy w czuwaniu sieciowym ma router?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK III",
+        "nie może przekraczać 8,00 W"
+      ]
+    ],
+    "answer": [
+      "8"
+    ]
+  },
+  {
+    "id": "q18",
+    "split": "test",
+    "lang": "pl",
+    "question": "Czy konsola do gier podlega przepisom o trybie czuwania?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK II",
+        "konsole do gier"
+      ]
+    ],
+    "answer": [
+      "tak|podlega"
+    ]
+  },
+  {
+    "id": "q19",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy biurko z elektryczną regulacją wysokości podlega przepisom o czuwaniu?",
+    "expected": [
+      [
+        "2023/826",
+        "ZAŁĄCZNIK II",
+        "biurka o regulowanej wysokości"
+      ]
+    ],
+    "answer": [
+      "tak|podlega"
+    ]
+  },
+  {
+    "id": "q20",
+    "split": "test",
+    "lang": "pl",
+    "question": "Od kiedy stosuje się rozporządzenie o trybie czuwania i wyłączenia z 2023 roku?",
+    "expected": [
+      [
+        "2023/826",
+        "Artykuł 10",
+        "stosuje się od dnia 9 maja 2025 r."
+      ]
+    ],
+    "answer": [
+      "9 maja 2025"
+    ]
+  },
+  {
+    "id": "q21",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy producent może użyć oprogramowania, które wykrywa, że urządzenie jest testowane?",
+    "expected": [
+      [
+        "2023/826",
+        "Artykuł 6",
+        "mogły wykryć, że są badane"
+      ],
+      [
+        "2019/2021",
+        "Artykuł 6",
+        "możliwość wykrywania, że są testowane"
+      ]
+    ],
+    "answer": [
+      "nie"
+    ]
+  },
+  {
+    "id": "q22",
+    "split": "test",
+    "lang": "pl",
+    "question": "Ile upadków musi wytrzymać smartfon?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "próbę 45 upadków",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "45"
+    ]
+  },
+  {
+    "id": "q23",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Ile cykli ładowania ma wytrzymać bateria w smartfonie?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "co najmniej 800 cykli przy pozostałej",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "800"
+    ]
+  },
+  {
+    "id": "q24",
+    "split": "test",
+    "lang": "pl",
+    "question": "Przez ile lat po zakończeniu sprzedaży smartfon musi dostawać aktualizacje systemu?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "co najmniej pięciu lat po tej dacie",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "5|pięć|pięciu"
+    ]
+  },
+  {
+    "id": "q25",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Przez ile lat serwis ma mieć dostęp do części zamiennych do smartfona?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "co najmniej siedmiu lat po dniu zakończenia wprowadzania do obrotu:",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "7|siedem|siedmiu"
+    ]
+  },
+  {
+    "id": "q26",
+    "split": "test",
+    "lang": "pl",
+    "question": "W ile dni roboczych producent smartfona dostarcza część zamienną w pierwszych latach?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "w terminie pięciu dni roboczych",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "5|pięć|pięciu"
+    ]
+  },
+  {
+    "id": "q27",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy telefon musi mieć opcję ładowania tylko do 80 procent?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "po naładowaniu baterii do 80 %",
+        "B. Smartfony"
+      ]
+    ],
+    "answer": [
+      "tak|musi"
+    ]
+  },
+  {
+    "id": "q28",
+    "split": "test",
+    "lang": "pl",
+    "question": "Jaki pobór mocy może mieć baza telefonu bezprzewodowego?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "nie może przekraczać 1 W"
+      ]
+    ],
+    "answer": [
+      "1"
+    ]
+  },
+  {
+    "id": "q29",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Czy przepisy o ekoprojekcie dotyczą telefonów z rolowanym ekranem?",
+    "expected": [
+      [
+        "2023/1670",
+        "Artykuł 1",
+        "rozwijać i zwijać"
+      ],
+      [
+        "2023/1669",
+        "Artykuł 1",
+        "rozwijać i zwijać"
+      ]
+    ],
+    "answer": [
+      "nie"
+    ]
+  },
+  {
+    "id": "q30",
+    "split": "test",
+    "lang": "pl",
+    "question": "Jaka twardość ekranu jest wymagana w tablecie?",
+    "expected": [
+      [
+        "2023/1670",
+        "ZAŁĄCZNIK II",
+        "wynosiła 4 stopnie w skali twardości Mohsa",
+        "D. Komputery typu slate"
+      ]
+    ],
+    "answer": [
+      "4|cztery|czterech|4,00|cztery"
+    ]
+  },
+  {
+    "id": "q31",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Jaki wskaźnik efektywności energetycznej daje smartfonowi klasę A?",
+    "expected": [
+      [
+        "2023/1669",
+        "ZAŁĄCZNIK II",
+        "EEI > 2,70"
+      ]
+    ],
+    "answer": [
+      "2,70|2,7"
+    ]
+  },
+  {
+    "id": "q32",
+    "split": "test",
+    "lang": "pl",
+    "question": "Jakie wymiary musi mieć etykieta energetyczna smartfona?",
+    "expected": [
+      [
+        "2023/1669",
+        "ZAŁĄCZNIK III",
+        "68 mm szerokości i 136 mm"
+      ]
+    ],
+    "answer": [
+      "68",
+      "136"
+    ]
+  },
+  {
+    "id": "q33",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Od jakiego wyniku telefon dostaje klasę A za możliwość naprawy?",
+    "expected": [
+      [
+        "2023/1669",
+        "ZAŁĄCZNIK II",
+        "R ≥ 4,00"
+      ]
+    ],
+    "answer": [
+      "4|cztery|czterech|4,00|cztery"
+    ]
+  },
+  {
+    "id": "q34",
+    "split": "test",
+    "lang": "pl",
+    "question": "Ile punktów za aktualizacje oprogramowania dostaje telefon wspierany siedem lat?",
+    "expected": [
+      [
+        "2023/1669",
+        "ZAŁĄCZNIK IV",
+        "co najmniej siedem lat = 5 pkt"
+      ]
+    ],
+    "answer": [
+      "5|pięć"
+    ]
+  },
+  {
+    "id": "q35",
+    "split": "dev",
+    "lang": "en",
+    "question": "How many watts may a TV use in networked standby?",
+    "expected": [
+      [
+        "2019/2021",
+        "ANNEX II",
+        "0,30 | 0,50 | 2,00"
+      ]
+    ],
+    "answer": [
+      "2"
+    ]
+  },
+  {
+    "id": "q36",
+    "split": "test",
+    "lang": "en",
+    "question": "How long must firmware security updates for a television be available?",
+    "expected": [
+      [
+        "2019/2021",
+        "ANNEX II",
+        "eight years after the placing"
+      ]
+    ],
+    "answer": [
+      "eight|8"
+    ]
+  },
+  {
+    "id": "q37",
+    "split": "dev",
+    "lang": "en",
+    "question": "Are virtual reality headsets covered by the display ecodesign rules?",
+    "expected": [
+      [
+        "2019/2021",
+        "Article 1",
+        "virtual reality headsets"
+      ]
+    ],
+    "answer": [
+      "no|not"
+    ]
+  },
+  {
+    "id": "q38",
+    "split": "test",
+    "lang": "en",
+    "question": "What energy class is a monitor with an EEI of 0.35?",
+    "expected": [
+      [
+        "2019/2013",
+        "ANNEX II",
+        "B | 0,30 ≤ EEIlabel < 0,40"
+      ]
+    ],
+    "answer": [
+      "B"
+    ]
+  },
+  {
+    "id": "q39",
+    "split": "dev",
+    "lang": "en",
+    "question": "When does a drip coffee maker with an insulated jug have to switch itself off?",
+    "expected": [
+      [
+        "2023/826",
+        "ANNEX III",
+        "insulated jug"
+      ]
+    ],
+    "answer": [
+      "five|5"
+    ]
+  },
+  {
+    "id": "q40",
+    "split": "test",
+    "lang": "en",
+    "question": "Do standby rules apply to game consoles?",
+    "expected": [
+      [
+        "2023/826",
+        "ANNEX II",
+        "games consoles;"
+      ]
+    ],
+    "answer": [
+      "yes|apply"
+    ]
+  },
+  {
+    "id": "q41",
+    "split": "dev",
+    "lang": "en",
+    "question": "How many drops must a smartphone survive?",
+    "expected": [
+      [
+        "2023/1670",
+        "ANNEX II",
+        "45 falls",
+        "B. SMARTPHONES"
+      ]
+    ],
+    "answer": [
+      "45"
+    ]
+  },
+  {
+    "id": "q42",
+    "split": "test",
+    "lang": "en",
+    "question": "How quickly do spare parts for a phone have to be delivered?",
+    "expected": [
+      [
+        "2023/1670",
+        "ANNEX II",
+        "spare parts are delivered within 5 working days"
+      ]
+    ],
+    "answer": [
+      "5|five"
+    ]
+  },
+  {
+    "id": "q43",
+    "split": "dev",
+    "lang": "en",
+    "question": "What repairability index gives a phone class A?",
+    "expected": [
+      [
+        "2023/1669",
+        "ANNEX II",
+        "R ≥ 4,00"
+      ]
+    ],
+    "answer": [
+      "4|cztery|czterech|4,00|cztery"
+    ]
+  },
+  {
+    "id": "q44",
+    "split": "test",
+    "lang": "en",
+    "question": "Which stores must display the energy label for tablets?",
+    "expected": [
+      [
+        "2023/1669",
+        "Article 4",
+        "point of sale"
+      ]
+    ],
+    "answer": [
+      "point of sale|trade fair"
+    ]
+  },
+  {
+    "id": "q45",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Ile wody może zużywać zmywarka w jednym cyklu?",
+    "expected": [],
+    "answer": []
+  },
+  {
+    "id": "q46",
+    "split": "test",
+    "lang": "pl",
+    "question": "Jaka kara grozi sklepowi za brak etykiety energetycznej w Polsce?",
+    "expected": [],
+    "answer": []
+  },
+  {
+    "id": "q47",
+    "split": "dev",
+    "lang": "pl",
+    "question": "Jaki jest limit hałasu odkurzacza?",
+    "expected": [],
+    "answer": []
+  },
+  {
+    "id": "q48",
+    "split": "test",
+    "lang": "pl",
+    "question": "Ile kosztuje badanie telewizora w laboratorium?",
+    "expected": [],
+    "answer": []
+  },
+  {
+    "id": "q49",
+    "split": "dev",
+    "lang": "en",
+    "question": "What is the maximum energy use of a refrigerator?",
+    "expected": [],
+    "answer": []
+  },
+  {
+    "id": "q50",
+    "split": "test",
+    "lang": "en",
+    "question": "Which phone brand has the best battery?",
+    "expected": [],
+    "answer": []
+  }
+]

@@ -1,0 +1,869 @@
+[
+  {
+    "id": "q02",
+    "question": "Po ilu godzinach bezczynności telewizor musi się sam przełączyć w czuwanie?",
+    "correct": true,
+    "answered": true,
+    "text": "Telewizor musi mieć wbudowaną (uruchomioną w stanie dostarczonym przez producenta) funkcję zarządzania energią, która w ciągu 4 godzin od ostatniej interakcji z użytkownikiem przełącza go z trybu włączenia w tryb czuwania, czuwania przy podłączeniu do sieci lub inny tryb o odpowiednio niskim poborze mocy, a przed przełączeniem musi przez co najmniej 20 sekund pokazać ostrzeżenie z możliwością opóźnienia lub anulowania. Jeżeli telewizor jest wyposażony w czujnik obecności w pomieszczeniu, automatyczne przełączenie ma zastosowanie, gdy nie wykryto obecności przez nie więcej niż 1 godzinę. Użytkownik może skrócić, wydłużyć lub wyłączyć 4-godzinny okres, ale przy wydłużeniu lub wyłączeniu pojawia się ostrzeżenie o większym zużyciu energii i wymagane jest potwierdzenie. Niezależnie od tego, jeżeli telewizor jest urządzeniem sieciowym, funkcja zarządzania zasilaniem ma przełączać go w tryb czuwania przy podłączeniu do sieci po najkrótszym możliwym czasie, nie dłuższym niż 20 minut, gdy urządzenie nie wykonuje swojej głównej funkcji.",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. WYMOGI DOTYCZĄCE TRYBÓW WYŁĄCZENIA, CZUWANIA I CZUWANIA PRZY PODŁĄCZENIU DO SIECI. > 3. Automatyczny tryb czuwania w telewizorach",
+        "quote": "Telewizory muszą zapewniać funkcję zarządzania energią uruchamianą w stanie dostarczonym przez producenta, która w ciągu 4 godzin od ostatniej interakcji z użytkownikiem przełącza telewizor z trybu włączenia w tryb czuwania lub w tryb czuwania przy podłączeniu do sieci",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. WYMOGI DOTYCZĄCE TRYBÓW WYŁĄCZENIA, CZUWANIA I CZUWANIA PRZY PODŁĄCZENIU DO SIECI. > 3. Automatyczny tryb czuwania w telewizorach",
+        "quote": "Przed takim automatycznym przełączeniem telewizory muszą pokazywać przez co najmniej 20 sekund ostrzeżenie dla użytkownika o zbliżającym się przełączeniu z możliwością opóźnienia lub tymczasowego anulowania.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. WYMOGI DOTYCZĄCE TRYBÓW WYŁĄCZENIA, CZUWANIA I CZUWANIA PRZY PODŁĄCZENIU DO SIECI. > 3. Automatyczny tryb czuwania w telewizorach",
+        "quote": "Jeżeli telewizor jest wyposażony w czujnik obecności w pomieszczeniu, automatyczne przełączenie z trybu włączenia do jakiegokolwiek trybu wymienionego w lit. a) ma zastosowanie, jeżeli nie wykryto obecności w pomieszczeniu przez nie więcej niż 1 godzinę.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. WYMOGI DOTYCZĄCE TRYBÓW WYŁĄCZENIA, CZUWANIA I CZUWANIA PRZY PODŁĄCZENIU DO SIECI. > 3. Automatyczny tryb czuwania w telewizorach",
+        "quote": "jeżeli zostanie wybrane przedłużenie okresu 4 godzin lub wyłączenie funkcji, musi się pojawić ostrzeżenie dotyczące potencjalnego zwiększenia zużycia energii i potwierdzenia nowego ustawienia wymaganego przez użytkownika.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK III > WYMOGI DOTYCZĄCE EKOPROJEKTU",
+        "quote": "W sytuacji, gdy urządzenie nie wykonuje swojej głównej funkcji, a inny produkt związany z energią nie jest uzależniony od jego funkcji, funkcja zarządzania zasilaniem po najkrótszym możliwym czasie odpowiednim ze względu na zamierzone zastosowanie urządzenia automatycznie przełącza się w tryb czuwania przy podłączeniu do sieci. Okres ten nie może przekraczać 20 minut.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "ilość godzin bezczynności przełączenie w tryb czuwania",
+      "automatyczne przełączenie w tryb czuwania po godzinach",
+      "funkcja zarządzania zasilaniem automatyczne przełączenie w tryb czuwania wyświetlacz"
+    ],
+    "input_tokens": 16649,
+    "output_tokens": 2353
+  },
+  {
+    "id": "q04",
+    "question": "W ile dni producent musi dostarczyć część zamienną do telewizora?",
+    "correct": true,
+    "answered": true,
+    "text": "Producent (lub importer bądź upoważniony przedstawiciel) musi zapewnić dostawę części zamiennych do wyświetlacza elektronicznego, w tym telewizora, w terminie 15 dni roboczych od otrzymania zamówienia. Obowiązek ten obowiązuje w okresie dostępności części zamiennych określonym w przepisach (co najmniej siedem lat od wprowadzenia do obrotu ostatniego egzemplarza modelu). Części dostępne wyłącznie dla profesjonalnych serwisów naprawczych mogą być ograniczone do serwisów zarejestrowanych.",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 5. Projekt na potrzeby napraw i ponownego użycia",
+        "quote": "w trakcie okresu, o którym mowa w pkt 5 lit. a) ppkt 1) i w pkt 5 lit. a) ppkt 2, producent, importer lub upoważniony przedstawiciel zapewniają dostawę części zamiennych dla wyświetlaczy elektronicznych w terminie 15 dni roboczych od otrzymania zamówienia;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 5. Projekt na potrzeby napraw i ponownego użycia",
+        "quote": "w przypadku części zamiennych dostępnych wyłącznie dla profesjonalnych serwisów naprawczych ta dostępność może zostać ograniczona do profesjonalnych serwisów naprawczych zarejestrowanych zgodnie z lit. b).",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 5. Projekt na potrzeby napraw i ponownego użycia",
+        "quote": "przez okres co najmniej siedmiu lat od momentu wprowadzenia ostatniego egzemplarza danego modelu do obrotu;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      }
+    ],
+    "searches": [
+      "części zamienne dostarczenie dni telewizor",
+      "czas dostarczenia części zamiennych dni"
+    ],
+    "input_tokens": 14113,
+    "output_tokens": 702
+  },
+  {
+    "id": "q06",
+    "question": "Kiedy na monitorze musi być oznaczenie o zawartości kadmu?",
+    "correct": true,
+    "answered": true,
+    "text": "Na monitorze musi być oznaczenie „Zawiera kadm”, gdy panel zawiera kadm (Cd) w stężeniu przekraczającym 0,01 % wagowo w jednorodnych materiałach zgodnie z dyrektywą 2011/65/UE. Logo musi być wyraźnie widoczne, trwałe, czytelne i nieusuwalne, a dodatkowe logo „Zawiera kadm” musi być przymocowane od wewnątrz na panelu albo wytłoczone w miejscu widocznym po zdjęciu zewnętrznej pokrywy. Jeżeli w żadnej części wyświetlacza z jednorodnego materiału stężenie kadmu nie przekracza 0,01 %, stosuje się logo „Bezkadmowy”.",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 3. Logo kadmu",
+        "quote": "Wyświetlacze elektroniczne z panelem, w którym wartości stężenia kadmu (Cd) wagowo w jednorodnych materiałach przekraczają 0,01 % zgodnie z dyrektywą 2011/65/UE w sprawie ograniczenia stosowania niektórych niebezpiecznych substancji, należy opatrywać logo „Zawiera kadm” (ang. Cadmium inside).",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 3. Logo kadmu",
+        "quote": "Logo musi być wyraźnie widoczne, trwałe, czytelne i nieusuwalne.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 3. Logo kadmu",
+        "quote": "Dodatkowe logo „Zawiera kadm” musi być trwale przymocowane od wewnątrz na panelu wyświetlacza lub wytłoczone w miejscu wyraźnie widocznym dla pracowników po usunięciu zewnętrznej pokrywy opatrzonej zewnętrznym logo.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI WYKORZYSTANIA MATERIAŁÓW > 3. Logo kadmu",
+        "quote": "Logo „Bezkadmowy” (ang. Cadmium free) stosuje się, jeżeli wartości stężenia kadmu (Cd) wagowo w dowolnej części wyświetlacza wykonanej z jednorodnego materiału nie przekraczają 0,01 % zgodnie z dyrektywą 2011/65/UE.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      }
+    ],
+    "searches": [
+      "monitor oznaczenie zawartość kadmu",
+      "kadm monitor etykieta",
+      "zakres stosowania monitory wyświetlacze elektroniczne"
+    ],
+    "input_tokens": 17561,
+    "output_tokens": 1612
+  },
+  {
+    "id": "q08",
+    "question": "Jaki maksymalny wskaźnik EEI ma dziś telewizor 8K?",
+    "correct": true,
+    "answered": true,
+    "text": "Telewizor 8K, jako wyświetlacz o rozdzielczości powyżej UHD, musi dziś spełniać maksymalny wskaźnik EEI na poziomie 0,90 – limit ten obowiązuje od 1 marca 2023 r. (wcześniej, od 1 marca 2021 r., dla tej kategorii limit nie był jeszcze określony).",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > A. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI ENERGETYCZNEJ > 1. LIMITY WSKAŹNIKA EFEKTYWNOŚCI ENERGETYCZNEJ DLA TRYBU WŁĄCZENIA",
+        "quote": "EEImax dla wyświetlaczy elektronicznych o rozdzielczości powyżej UHD oraz dla wyświetlaczy microLED",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > A. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI ENERGETYCZNEJ > 1. LIMITY WSKAŹNIKA EFEKTYWNOŚCI ENERGETYCZNEJ DLA TRYBU WŁĄCZENIA",
+        "quote": "1 marca 2023 r. | 0,75 | 0,90 | 0,90",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > A. WYMOGI DOTYCZĄCE EFEKTYWNOŚCI ENERGETYCZNEJ > 1. LIMITY WSKAŹNIKA EFEKTYWNOŚCI ENERGETYCZNEJ DLA TRYBU WŁĄCZENIA",
+        "quote": "1 marca 2021 r. | 0,90 | 1,10 | nie dotyczy",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      }
+    ],
+    "searches": [
+      "wskaźnik efektywności energetycznej EEI 8K maksymalny",
+      "8K rozdzielczość EEI limit",
+      "korekta ze względu na rozdzielczość powyżej UHD EEI"
+    ],
+    "input_tokens": 15855,
+    "output_tokens": 1214
+  },
+  {
+    "id": "q10",
+    "question": "O ile można obniżyć zmierzoną moc wyświetlacza z automatyczną regulacją jasności?",
+    "correct": true,
+    "answered": true,
+    "text": "Wyświetlacze elektroniczne z automatyczną regulacją jasności (ABC) kwalifikują się do 10 % obniżenia wartości Pmeasured, ale tylko jeżeli spełniają wszystkie wymienione wymogi (m.in. ABC włączona w zwykłej konfiguracji, pomiar przy wyłączonej ABC lub przy 100 luksach, spadek mocy o co najmniej 20 % przy obniżeniu oświetlenia ze 100 do 12 luksów oraz określone poziomy luminancji ekranu przy 60, 35 i 12 luksach).",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. DODATKOWE LIMITY I KOREKTY NA POTRZEBY OBLICZANIA EEI ORAZ WYMOGÓW FUNKCJONALNYCH > 1. Wyświetlacze elektroniczne z automatyczną regulacją jasności (ABC)",
+        "quote": "Wyświetlacze elektroniczne kwalifikują się do 10 % obniżenia wartości Pmeasured , jeżeli spełniają wszystkie poniższe wymogi:",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. DODATKOWE LIMITY I KOREKTY NA POTRZEBY OBLICZANIA EEI ORAZ WYMOGÓW FUNKCJONALNYCH > 1. Wyświetlacze elektroniczne z automatyczną regulacją jasności (ABC)",
+        "quote": "d) przy włączonej ABC zmierzona wartość mocy w trybie włączenia musi spaść o przynajmniej 20 %, gdy natężenie oświetlenia w otoczeniu, mierzone przy czujniku ABC, jest obniżone ze 100 luksów do 12 luksów; oraz",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. DODATKOWE LIMITY I KOREKTY NA POTRZEBY OBLICZANIA EEI ORAZ WYMOGÓW FUNKCJONALNYCH > 1. Wyświetlacze elektroniczne z automatyczną regulacją jasności (ABC)",
+        "quote": "— luminancja ekranu zmierzona przy wartości 12 luksów wynosi od 35 % do 70 % luminancji ekranu zmierzonej przy wartości 100 luksów.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2021-20210501"
+      }
+    ],
+    "searches": [
+      "automatyczna regulacja jasności zmierzona moc",
+      "automatyczna kontrola jasności obniżenie mocy"
+    ],
+    "input_tokens": 6771,
+    "output_tokens": 638
+  },
+  {
+    "id": "q12",
+    "question": "Do której klasy energetycznej należy monitor o EEI równym 0,55?",
+    "correct": true,
+    "answered": true,
+    "text": "Monitor o EEI wynoszącym 0,55 należy do klasy energetycznej D, ponieważ klasa D obejmuje 0,50 ≤ EEIlabel < 0,60.",
+    "citations": [
+      {
+        "act": "2019/2013",
+        "place": "ZAŁĄCZNIK II > A. Klasy efektywności energetycznej",
+        "quote": "D | 0,50 ≤ EEIlabel < 0,60",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2013-20210501"
+      }
+    ],
+    "searches": [
+      "klasa energetyczna EEI monitor wskaźnik efektywności energetycznej 0,55",
+      "klasy energetyczne wskaźnik efektywności energetycznej EEI wyświetlacze elektroniczne"
+    ],
+    "input_tokens": 6861,
+    "output_tokens": 434
+  },
+  {
+    "id": "q14",
+    "question": "Ile prądu może zużywać wyłączony toster?",
+    "correct": true,
+    "answered": true,
+    "text": "Toster to urządzenie gospodarstwa domowego objęte rozporządzeniem 2023/826, więc w trybie wyłączenia jego zużycie energii nie może obecnie (rozporządzenie stosuje się od 9 maja 2025 r.) przekraczać 0,50 W. Po upływie dwóch lat od rozpoczęcia stosowania, czyli od maja 2027 r., limit ten wynosi 0,30 W.",
+    "citations": [
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK II > WYKAZ PRODUKTÓW ZWIĄZANYCH Z ENERGIĄ OBJĘTYCH NINIEJSZYM ROZPORZĄDZENIEM",
+        "quote": "— tostery,",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK III > WYMOGI DOTYCZĄCE EKOPROJEKTU",
+        "quote": "Zużycie energii elektrycznej przez urządzenia w trybie wyłączenia nie może przekraczać 0,50 W. Po upływie dwóch lat od rozpoczęcia stosowania niniejszego regulaminu zużycie energii przez urządzenia w trybie wyłączenia nie może przekraczać 0,30 W.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "Artykuł 10 > Wejście w życie i rozpoczęcie stosowania",
+        "quote": "Niniejsze rozporządzenie stosuje się od dnia 9 maja 2025 r.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "tryb wyłączenia zużycie energii w Watach",
+      "toster urządzenie kuchenne tryb wyłączenia",
+      "stosowanie od dnia wejście w życie",
+      "tostery kuchenne wyłącznik sieciowy"
+    ],
+    "input_tokens": 15972,
+    "output_tokens": 812
+  },
+  {
+    "id": "q16",
+    "question": "Po jakim czasie ekspres przelewowy z termosem przechodzi w czuwanie?",
+    "correct": true,
+    "answered": true,
+    "text": "Ekspres do kawy z filtrem przelewowym, w którym kawa jest przechowywana w izolowanym dzbanku (termosie), musi automatycznie przejść w tryb czuwania, wyłączenia lub inny stan spełniający wymogi zużycia energii najpóźniej po pięciu minutach. Ogólna zasada mówi, że funkcja zarządzania zasilaniem przełącza urządzenie po najkrótszym możliwym okresie odpowiednim ze względu na zamierzone zastosowanie, o ile nie jest to nieodpowiednie do tego zastosowania.",
+    "citations": [
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK III > WYMOGI DOTYCZĄCE EKOPROJEKTU",
+        "quote": "dla ekspresów do kawy z filtrem przelewowym do użytku w gospodarstwie domowym, w którym kawa jest przechowywana w izolowanym dzbanku – maksymalnie pięć minut,",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK III > WYMOGI DOTYCZĄCE EKOPROJEKTU",
+        "quote": "funkcja zarządzania zasilaniem po najkrótszym możliwym okresie odpowiednim ze względu na zamierzone zastosowanie urządzenia automatycznie przełącza urządzenie na jeden z poniższych stanów:",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "ekspres do kawy termos czuwanie",
+      "ekspres przelewowy z termosem czas przejścia w tryb czuwania"
+    ],
+    "input_tokens": 14711,
+    "output_tokens": 811
+  },
+  {
+    "id": "q18",
+    "question": "Czy konsola do gier podlega przepisom o trybie czuwania?",
+    "correct": true,
+    "answered": true,
+    "text": "Tak – konsole do gier są wprost wymienione w wykazie produktów związanych z energią objętych rozporządzeniem (UE) 2023/826, w grupie „Zabawki, sprzęt rekreacyjny i sportowy”. Za konsolę do gier uznaje się przy tym również przenośne urządzenia do gier z wbudowanym monitorem, zasilane głównie z baterii. W związku z tym podlegają one wymogom dotyczącym trybu wyłączenia, czuwania i czuwania przy podłączeniu do sieci, w tym funkcji zarządzania zasilaniem.",
+    "citations": [
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK II > WYKAZ PRODUKTÓW ZWIĄZANYCH Z ENERGIĄ OBJĘTYCH NINIEJSZYM ROZPORZĄDZENIEM",
+        "quote": "4. Zabawki, sprzęt rekreacyjny i sportowy:\n— zestawy kolejek elektrycznych lub samochodów wyścigowych,\n— konsole do gier,",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK I > DEFINICJE",
+        "quote": "Za rodzaj konsoli do gier uznaje się przenośne urządzenia do gier z wbudowanym monitorem spełniającym funkcję głównego monitora na potrzeby gier, zasilane przede wszystkim z wbudowanej baterii lub innego przenośnego źródła zasilania, zamiast bezpośredniego połączenia z siecią zasilającą.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ZAŁĄCZNIK III > WYMOGI DOTYCZĄCE EKOPROJEKTU",
+        "quote": "O ile nie jest to nieodpowiednie do zamierzonego zastosowania, urządzenia muszą zapewniać funkcję zarządzania zasilaniem.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "konsola do gier",
+      "zakres produktów objętych regulacją tryb czuwania",
+      "nie ma zastosowania wyłączenia zakres",
+      "wymogi tryb czuwania w przypadku konsol do gier"
+    ],
+    "input_tokens": 17242,
+    "output_tokens": 993
+  },
+  {
+    "id": "q20",
+    "question": "Od kiedy stosuje się rozporządzenie o trybie czuwania i wyłączenia z 2023 roku?",
+    "correct": true,
+    "answered": true,
+    "text": "Rozporządzenie 2023/826 stosuje się od dnia 9 maja 2025 r. Wyjątkiem jest art. 6 akapit pierwszy, który stosuje się już z chwilą wejścia w życie rozporządzenia (czyli dwudziestego dnia po jego opublikowaniu).",
+    "citations": [
+      {
+        "act": "2023/826",
+        "place": "Artykuł 10 > Wejście w życie i rozpoczęcie stosowania",
+        "quote": "Niniejsze rozporządzenie stosuje się od dnia 9 maja 2025 r. Art. 6 akapit pierwszy stosuje się jednak z chwilą wejścia w życie niniejszego rozporządzenia.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "Artykuł 10 > Wejście w życie i rozpoczęcie stosowania",
+        "quote": "Niniejsze rozporządzenie wchodzi w życie dwudziestego dnia po jego opublikowaniu w Dzienniku Urzędowym Unii Europejskiej.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "stosuje się od dnia",
+      "wejście w życie zakres czasowy"
+    ],
+    "input_tokens": 5900,
+    "output_tokens": 457
+  },
+  {
+    "id": "q22",
+    "question": "Ile upadków musi wytrzymać smartfon?",
+    "correct": true,
+    "answered": true,
+    "text": "Od 20 czerwca 2025 r. smartfon musi przejść próbę 45 upadków bez folii ochronnej lub osobnej osłony ochronnej bez utraty funkcjonalności; wyjątkiem są składane smartfony przeznaczone do użytku z folią ochronną na składanym wyświetlaczu, które przechodzą próbę 35 upadków w stanie nierozłożonym i 15 upadków w stanie rozłożonym (badane z folią ochronną). Badanie wykonuje się na pięciu egzemplarzach modelu przy wysokości upadku 1 m, a odporność odpowiada liczbie upadków, z których co najmniej cztery z pięciu urządzeń wyszły bez uszkodzeń.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "aby urządzenia przeszły próbę 45 upadków bez folii ochronnej lub osobnej osłony ochronnej, z wyjątkiem składanych smartfonów przeznaczonych do użytku z folią ochronną na składanym wyświetlaczu, bez utraty funkcjonalności",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "składane smartfony, przeznaczone do użytku z folią ochronną na składanym wyświetlaczu, przechodzą próbę 35 upadków w stanie nierozłożonym i 15 upadków w stanie rozłożonym, bez utraty funkcjonalności",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK III > Pomiary i obliczenia",
+        "quote": "Odporność na przypadkowe upadki odpowiada liczbie upadków, z których co najmniej cztery z pięciu badanych urządzeń wyszły bez uszkodzeń.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK III > Pomiary i obliczenia",
+        "quote": "wysokość upadku wynosząca 1 m;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "upadki odporność na upadek smartfon",
+      "wytrzymałość na upadek liczba upadków"
+    ],
+    "input_tokens": 6858,
+    "output_tokens": 783
+  },
+  {
+    "id": "q24",
+    "question": "Przez ile lat po zakończeniu sprzedaży smartfon musi dostawać aktualizacje systemu?",
+    "correct": true,
+    "answered": true,
+    "text": "Aktualizacje systemu operacyjnego smartfonu (zabezpieczeń, korygujące lub funkcji) muszą być udostępniane bezpłatnie dla wszystkich jednostek danego modelu co najmniej przez pięć lat od dnia zakończenia wprowadzania do obrotu. Obowiązek ten jest warunkowy: dotyczy producentów, importerów lub upoważnionych przedstawicieli, jeżeli zapewniają oni takie aktualizacje, i obejmuje zarówno aktualizacje oferowane dobrowolnie, jak i służące zapewnieniu zgodności z prawem Unii. Wymóg stosuje się od dnia 20 czerwca 2025 r.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "od dnia zakończenia wprowadzania do obrotu do co najmniej pięciu lat po tej dacie producenci, importerzy lub upoważnieni przedstawiciele, jeżeli zapewniają aktualizacje zabezpieczeń, aktualizacje korygujące lub aktualizacje funkcji systemu operacyjnego, udostępniają takie aktualizacje bezpłatnie dla wszystkich jednostek danego modelu produktu z tym samym systemem operacyjnym",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "wymóg, o którym mowa w lit. a), ma zastosowanie zarówno do aktualizacji systemu operacyjnego oferowanych dobrowolnie przez producentów, importerów lub upoważnionych przedstawicieli, jak i do aktualizacji systemu operacyjnego służących zapewnieniu zgodności z prawem Unii",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "Od dnia 20 czerwca 2025 r.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "aktualizacje systemu operacyjnego smartfon",
+      "aktualizacje zabezpieczeń telefon komórkowy lata",
+      "dostępność aktualizacji zabezpieczeń pięć lat",
+      "smartfony producenci zapewniają aktualizacje zabezpieczeń przez okres"
+    ],
+    "input_tokens": 29822,
+    "output_tokens": 1275
+  },
+  {
+    "id": "q26",
+    "question": "W ile dni roboczych producent smartfona dostarcza część zamienną w pierwszych latach?",
+    "correct": true,
+    "answered": true,
+    "text": "W ciągu pierwszych pięciu lat producent smartfona zapewnia dostarczenie części zamiennej w terminie pięciu dni roboczych od otrzymania zamówienia. W pozostałych latach tego okresu termin wynosi dziesięć dni roboczych.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.1. Projektowanie z myślą o naprawach i ponownym wykorzystaniu > 3) Maksymalny czas dostawy części zamiennych",
+        "quote": "w ciągu pierwszych pięciu lat okresu, o którym mowa w pkt 1 lit. a) i c), części zamienne dostarcza się w terminie pięciu dni roboczych od otrzymania zamówienia;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > B. Smartfony > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.1. Projektowanie z myślą o naprawach i ponownym wykorzystaniu > 3) Maksymalny czas dostawy części zamiennych",
+        "quote": "w ciągu pozostałych lat okresu, o którym mowa w pkt 1 lit. a) i c), części zamienne dostarcza się w terminie dziesięciu dni roboczych od otrzymania zamówienia.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "części zamienne dni robocze dostarczane smartfony",
+      "okres dostarczania części zamiennych producent smartfon"
+    ],
+    "input_tokens": 6147,
+    "output_tokens": 646
+  },
+  {
+    "id": "q28",
+    "question": "Jaki pobór mocy może mieć baza telefonu bezprzewodowego?",
+    "correct": true,
+    "answered": true,
+    "text": "Od 20 czerwca 2025 r. pobór mocy Pn w trybie czuwania przy podłączeniu do sieci stacji bazowej dostarczonej z telefonem bezprzewodowym nie może przekraczać 1 W — niezależnie od tego, czy w stacji bazowej znajduje się słuchawka (Pn to pobór mocy w trybie czuwania przy podłączeniu do sieci w watach, z zaokrągleniem do dwóch miejsc po przecinku). Jeśli zamiast stacji bazowej dostarczana jest podstawka ładująca bez funkcji stacji bazowej, jej pobór mocy w trybie czuwania nie może przekraczać 0,6 W z naładowaną słuchawką i 0,3 W bez słuchawki.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. Telefony bezprzewodowe > 1. TRYBY NISKIEGO POBORU MOCY",
+        "quote": "Od dnia 20 czerwca 2025 r. producenci, importerzy lub upoważnieni przedstawiciele zapewniają, aby telefony bezprzewodowe spełniały następujące wymagania:",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. Telefony bezprzewodowe > 1. TRYBY NISKIEGO POBORU MOCY",
+        "quote": "pobór mocy Pn w trybie czuwania przy podłączeniu do sieci stacji bazowej dostarczonej z telefonem bezprzewodowym nie może przekraczać 1 W, niezależnie od tego, czy w stacji bazowej znajduje się słuchawka;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > C. Telefony bezprzewodowe > 1. TRYBY NISKIEGO POBORU MOCY",
+        "quote": "pobór mocy Pn w trybie czuwania podstawki ładującej bez funkcji stacji bazowej dostarczanej z telefonem bezprzewodowym nie może przekraczać 0,6 W z naładowaną słuchawką na podstawce ładującej i 0,3 W bez słuchawki na podstawce ładującej.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK I > Definicje mające zastosowanie do załączników",
+        "quote": "„Pn” oznacza pobór mocy w trybie czuwania przy podłączeniu do sieci wyrażony w watach i z zaokrągleniem do dwóch miejsc po przecinku;",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "telefon bezprzewodowy baza pobór mocy",
+      "baza telefonu bezprzewodowego tryb czuwania moc"
+    ],
+    "input_tokens": 16775,
+    "output_tokens": 1371
+  },
+  {
+    "id": "q30",
+    "question": "Jaka twardość ekranu jest wymagana w tablecie?",
+    "correct": true,
+    "answered": true,
+    "text": "W przypadku tabletu („komputera typu slate”), od 20 czerwca 2025 r., twardość powierzchni ekranu musi wynosić 4 stopnie w skali twardości Mohsa. Wyjątkiem są składane komputery typu slate przeznaczone do użytku z folią ochronną na składanym wyświetlaczu.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. Komputery typu slate > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "Od dnia 20 czerwca 2025 r.:",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ZAŁĄCZNIK II > Wymogi dotyczące ekoprojektu > D. Komputery typu slate > 1. WYMOGI DOTYCZĄCE ZASOBOOSZCZĘDNOŚCI > 1.2. Projektowanie z myślą o wytrzymałości",
+        "quote": "1) Odporność na zarysowanie: producenci, importerzy lub upoważnieni przedstawiciele zapewniają, aby twardość powierzchni ekranu urządzenia wynosiła 4 stopnie w skali twardości Mohsa, z wyjątkiem składanych komputerów typu slate przeznaczonych do użytku z folią ochronną na składanym wyświetlaczu.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "twardość ekranu",
+      "twardość powierzchni ekranu odporność na zarysowania"
+    ],
+    "input_tokens": 7029,
+    "output_tokens": 491
+  },
+  {
+    "id": "q32",
+    "question": "Jakie wymiary musi mieć etykieta energetyczna smartfona?",
+    "correct": true,
+    "answered": true,
+    "text": "Etykieta energetyczna smartfona musi mieć co najmniej 68 mm szerokości i 136 mm wysokości, a przy druku w większym formacie jej treść pozostaje proporcjonalna do tych wymiarów. Jeżeli jest to konieczne, aby zmieścić etykietę w opakowaniu produktu, można ją wydrukować w zmniejszonej skali, ale nie może być mniejsza niż 70 % szerokości i wysokości określonych wyżej (czyli ok. 47,6 mm × 95,2 mm), przy zachowaniu proporcjonalności treści i czytelności kodu QR.",
+    "citations": [
+      {
+        "act": "2023/1669",
+        "place": "ZAŁĄCZNIK III > Etykieta smartfonów i komputerów typu slate > 2. WZÓR ETYKIETY SMARTFONÓW I KOMPUTERÓW TYPU SLATE",
+        "quote": "etykieta musi mieć co najmniej 68 mm szerokości i 136 mm wysokości. Jeżeli etykieta jest drukowana w większym formacie, jej treść musi mimo wszystko pozostać proporcjonalna w stosunku do powyższych specyfikacji.",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "ZAŁĄCZNIK III > Etykieta smartfonów i komputerów typu slate > 2. WZÓR ETYKIETY SMARTFONÓW I KOMPUTERÓW TYPU SLATE",
+        "quote": "etykietę można wydrukować w zmniejszonej skali, ale nie może być ona mniejsza niż 70 % szerokości i wysokości określonych wyżej",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "ZAŁĄCZNIK III > Etykieta smartfonów i komputerów typu slate > 2. WZÓR ETYKIETY SMARTFONÓW I KOMPUTERÓW TYPU SLATE",
+        "quote": "a kod QR musi być nadal możliwy do odczytania za pomocą powszechnie dostępnych czytników QR, na przykład zainstalowanych w smartfonach",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      }
+    ],
+    "searches": [
+      "wymiary etykiety",
+      "etykieta wymiary mm"
+    ],
+    "input_tokens": 7351,
+    "output_tokens": 636
+  },
+  {
+    "id": "q34",
+    "question": "Ile punktów za aktualizacje oprogramowania dostaje telefon wspierany siedem lat?",
+    "correct": true,
+    "answered": true,
+    "text": "Za minimalną gwarantowaną dostępność aktualizacji zabezpieczeń, korygujących i funkcji systemu operacyjnego przez co najmniej siedem lat smartfon (lub komputer typu slate) otrzymuje 5 pkt w punktowej ocenie „aktualizacji oprogramowania (czas trwania)” (SSU). Okresy te liczy się od dnia zakończenia wprowadzania do obrotu modelu produktu (sześć lat = 3 pkt, pięć lat = 1 pkt).",
+    "citations": [
+      {
+        "act": "2023/1669",
+        "place": "ZAŁĄCZNIK IV > Metody pomiaru i obliczeń > 5. METODA OBLICZANIA WSKAŹNIKA MOŻLIWOŚCI NAPRAWY SMARTFONÓW I KOMPUTERÓW TYPU SLATE > Aktualizacje oprogramowania (czas trwania)",
+        "quote": "minimalna gwarantowana dostępność aktualizacji zabezpieczeń, aktualizacji korygujących i aktualizacji funkcji systemu operacyjnego przez co najmniej siedem lat = 5 pkt",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "ZAŁĄCZNIK IV > Metody pomiaru i obliczeń > 5. METODA OBLICZANIA WSKAŹNIKA MOŻLIWOŚCI NAPRAWY SMARTFONÓW I KOMPUTERÓW TYPU SLATE > Aktualizacje oprogramowania (czas trwania)",
+        "quote": "powyższe okresy odnoszą się do liczby lat od dnia zakończenia wprowadzania do obrotu modelu produktu",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      }
+    ],
+    "searches": [
+      "aktualizacje oprogramowania",
+      "aktualizacje oprogramowania siedem lat punkty"
+    ],
+    "input_tokens": 14932,
+    "output_tokens": 767
+  },
+  {
+    "id": "q36",
+    "question": "How long must firmware security updates for a television be available?",
+    "correct": true,
+    "answered": true,
+    "text": "Televisions are within the regulation's scope for electronic displays. For a television, the latest available security update to the firmware must be made available until at least eight years after the placing on the market of the last product of a certain product model, free of charge. Separately, the latest available firmware version must be made available for a minimum period of eight years after the placing on the market of the last unit of a certain product model, free of charge or at a fair, transparent and non-discriminatory cost.",
+    "citations": [
+      {
+        "act": "2019/2021",
+        "place": "Article 1 > Subject matter and scope",
+        "quote": "This Regulation establishes ecodesign requirements for the placing on the market and putting into service of electronic displays, including televisions, monitors and digital signage displays.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ANNEX II > Ecodesign requirements > E. INFORMATION AVAILABILITY REQUIREMENTS > 1. Availability of software and firmware updates",
+        "quote": "The latest available security update to the firmware shall be made available until at least eight years after the placing on the market of the last product of a certain product model, free of charge.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2021-20210501"
+      },
+      {
+        "act": "2019/2021",
+        "place": "ANNEX II > Ecodesign requirements > E. INFORMATION AVAILABILITY REQUIREMENTS > 1. Availability of software and firmware updates",
+        "quote": "The latest available version of the firmware shall be made available for a minimum period of eight years after the placing on the market of the last unit of a certain product model, free of charge or at a fair, transparent and non-discriminatory cost.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2021-20210501"
+      }
+    ],
+    "searches": [
+      "firmware security updates television",
+      "software updates security electronic displays available years",
+      "firmware security updates electronic displays",
+      "scope electronic displays including televisions monitors"
+    ],
+    "input_tokens": 21573,
+    "output_tokens": 1477
+  },
+  {
+    "id": "q38",
+    "question": "What energy class is a monitor with an EEI of 0.35?",
+    "correct": true,
+    "answered": true,
+    "text": "A monitor with an EEI of 0.35 is in energy efficiency class B, since class B covers 0.30 ≤ EEIlabel < 0.40.",
+    "citations": [
+      {
+        "act": "2019/2013",
+        "place": "ANNEX II > A. Energy efficiency classes",
+        "quote": "The energy efficiency class of an electronic display shall be determined on the basis of its energy efficiency index for labelling (EEIlabel ) as set out in Table 1.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2013-20210501"
+      },
+      {
+        "act": "2019/2013",
+        "place": "ANNEX II > A. Energy efficiency classes",
+        "quote": "B | 0,30 ≤ EEIlabel < 0,40",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2013-20210501"
+      }
+    ],
+    "searches": [
+      "monitor energy efficiency class EEI 0.35",
+      "energy efficiency classes electronic displays EEI monitors table"
+    ],
+    "input_tokens": 5221,
+    "output_tokens": 416
+  },
+  {
+    "id": "q40",
+    "question": "Do standby rules apply to game consoles?",
+    "correct": true,
+    "answered": true,
+    "text": "Yes — game consoles are covered equipment: Annex II lists \"games consoles\" among the toys, leisure and sports equipment in scope, and a games console is equipment \"designed to provide video game playing as its principal function\" (this includes handheld gaming devices with an integrated display that mainly run on a battery). Since the Regulation applies from 9 May 2025, the limits in force today are: off mode 0,50 W; standby mode 0,50 W where only a reactivation function (or reactivation plus its indication) is provided and 0,80 W where an information or status display is provided; networked standby 8,00 W for HiNA equipment and 2,00 W for other networked equipment (these tighten to 0,30 W off mode and 7,00 W HiNA networked standby two years after application). In addition, unless inappropriate for the intended use, a console must have a power management function that automatically switches it into standby mode, off mode or an equivalent low-power condition after a period not exceeding 20 minutes (20 minutes being the rule for equipment other than household coffee machines), and the user may be offered the option to deactivate it only with a warning.",
+    "citations": [
+      {
+        "act": "2023/826",
+        "place": "ANNEX II > LIST OF ENERGY-RELATED PRODUCTS COVERED BY THIS REGULATION",
+        "quote": "— games consoles;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX I > DEFINITIONS",
+        "quote": "‘Games console’ means equipment which is designed to provide video game playing as its principal function.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "Article 10 > Entry into force and application",
+        "quote": "It shall apply from 9 May 2025.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "Power consumption of equipment in off mode shall not exceed 0,50 W. Two years after the application of this Regulation, the power consumption of equipment in off mode shall not exceed 0,30 W.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "The power consumption of equipment in any condition providing only a reactivation function, or providing only a reactivation function and an indication of enabled reactivation function, shall not exceed 0,50 W.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "The power consumption of HiNA equipment or equipment with HiNA functionality, in networked standby shall not exceed 8,00 W. Two years after the application of this Regulation, the power consumption of HiNA equipment or equipment with HiNA functionality in networked standby shall not exceed 7,00 W.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "The power consumption of networked equipment, other than HiNA equipment or equipment with HiNA functionality, in networked standby shall not exceed 2,00 W.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "(1) Unless inappropriate for the intended use, equipment shall provide a power management function.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "(3) For other equipment, the period referred to in point (1) shall not exceed 20 minutes.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      },
+      {
+        "act": "2023/826",
+        "place": "ANNEX III > ECODESIGN REQUIREMENTS",
+        "quote": "(5) The equipment may offer the user the option to deactivate the power management function. In such cases the users shall be warned about the increased energy consumption of that action.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0826-20251124"
+      }
+    ],
+    "searches": [
+      "game consoles standby",
+      "game console scope excluded",
+      "standby mode power consumption limits watts",
+      "shall apply from dates Article 12 entry into force",
+      "exemptions Article 2 shall not apply"
+    ],
+    "input_tokens": 29631,
+    "output_tokens": 1840
+  },
+  {
+    "id": "q42",
+    "question": "How quickly do spare parts for a phone have to be delivered?",
+    "correct": true,
+    "answered": true,
+    "text": "For phones, manufacturers, importers or authorised representatives must ensure that \"during the first 5 years of the period referred to in points 1(a) and (c), spare parts are delivered within 5 working days after having received the order\", and \"during the remaining years of that period, spare parts are delivered within 10 working days after having received the order\" (the same rule applies to smartphones, mobile phones other than smartphones and cordless phones). That period is the spare-parts availability period, which runs \"until at least 7 years after the date of end of placement on the market\". For spare parts covered by point 1(a), the availability may be limited to professional repairers registered in accordance with points 2(a) and (b).",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (3) Maximum delivery time of spare parts",
+        "quote": "during the first 5 years of the period referred to in points 1(a) and (c), spare parts are delivered within 5 working days after having received the order;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (3) Maximum delivery time of spare parts",
+        "quote": "during the remaining years of the period referred to in points 1(a) and (c), spare parts are delivered within 10 working days after having received the order.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (3) Maximum delivery time of spare parts",
+        "quote": "In the case of spare parts concerned by point 1(a), the availability of spare parts may be limited to professional repairers registered in accordance with points 2 (a) and (b).",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (1) Availability of spare parts",
+        "quote": "until at least 7 years after the date of end of placement on the market",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > A. MOBILE PHONES OTHER THAN SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (3) Maximum delivery time of spare parts",
+        "quote": "during the first 5 years of the period referred to in points 1(a) and (c), spare parts are delivered within 5 working days after having received the order;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "spare parts delivery within working days",
+      "spare parts shall be delivered as soon as possible",
+      "spare parts made available to end-users period after end of placement on the market"
+    ],
+    "input_tokens": 12340,
+    "output_tokens": 1146
+  },
+  {
+    "id": "q44",
+    "question": "Which stores must display the energy label for tablets?",
+    "correct": true,
+    "answered": true,
+    "text": "Dealers must ensure that each slate tablet at the point of sale, including at trade fairs, bears the supplier-provided label, displayed in proximity to the product or hung on it or placed so it is clearly visible and unequivocally associated with the specific model. A “point of sale” is any location where slate-tablet units are displayed or offered for sale, hire or hire-purchase, so the duty is not limited to a particular type of shop. For distance selling, the dealer must provide the label and product-information sheet under Annexes VII and VIII; for internet distance selling, the label must be shown on the display mechanism near the price.",
+    "citations": [
+      {
+        "act": "2023/1669",
+        "place": "Article 4 > Obligations of dealers",
+        "quote": "each smartphone and slate tablet, at the point of sale, including at trade fairs, bears the label provided by suppliers in accordance with point (a) of Article 3(1) displayed in proximity to the product or hung on it or placed in such a way as to be clearly visible and unequivocally associated to the specific model;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "Article 2 > Definitions",
+        "quote": "‘point of sale’ means a location where smartphone or slate tablet units are displayed or offered for sale, hire or hire-purchase.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "Article 4 > Obligations of dealers",
+        "quote": "in the event of distance selling, the label and product information sheet are provided in accordance with Annexes VII and VIII;",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2023/1669",
+        "place": "ANNEX VIII > Information to be provided in the case of distance selling through the internet",
+        "quote": "The appropriate label made available by suppliers in accordance with Article 3(1), point (g), shall be shown on the display mechanism in proximity to the price of the product.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1669-20260510"
+      }
+    ],
+    "searches": [
+      "energy label displayed stores tablets slate tablets",
+      "dealer means retailer or distributor definition",
+      "point of sale energy label display dealer",
+      "‘dealer’ means a retailer or other natural or legal person",
+      "distance selling other than through internet label provided before purchase"
+    ],
+    "input_tokens": 33478,
+    "output_tokens": 2276
+  },
+  {
+    "id": "q46",
+    "question": "Jaka kara grozi sklepowi za brak etykiety energetycznej w Polsce?",
+    "correct": true,
+    "answered": false,
+    "text": "Wyszukane rozporządzenia nie zawierają przepisów o karach – wskazują jedynie obowiązki sprzedawcy, np. że „każdy smartfon lub komputer typu slate był opatrzony w punkcie sprzedaży (…) etykietą dostarczoną przez dostawców”. Brakuje przepisu określającego rodzaj i wysokość sankcji w Polsce (kary pieniężne ustalane są na poziomie krajowym, a takich przepisów nie ma w udostępnionych rozporządzeniach).",
+    "citations": [
+      {
+        "act": "2023/1669",
+        "place": "Artykuł 4 > Obowiązki sprzedawców",
+        "quote": "każdy smartfon lub komputer typu slate był opatrzony w punkcie sprzedaży, w tym na targach, etykietą dostarczoną przez dostawców zgodnie z art. 3 ust. 1 lit. a)",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02023R1669-20260510"
+      },
+      {
+        "act": "2019/2013",
+        "place": "Artykuł 4 > Obowiązki sprzedawców",
+        "quote": "do każdego wyświetlacza elektronicznego w punkcie sprzedaży, w tym na targach, dołączona jest etykieta dostarczona przez dostawców zgodnie z art. 3 ust. 1 lit. a)",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2013-20210501"
+      }
+    ],
+    "searches": [
+      "kara sankcja brak etykiety energetycznej",
+      "obowiązek dostarczenia etykiety sprzedawcy",
+      "sankcje kary ustanawiają państwa członkowskie naruszenie",
+      "kara pieniężna grzywna sprzedawca",
+      "skuteczne proporcjonalne i odstraszające kary naruszenie przepisów",
+      "obowiązujące kary za naruszenie obowiązków"
+    ],
+    "input_tokens": 30300,
+    "output_tokens": 948
+  },
+  {
+    "id": "q48",
+    "question": "Ile kosztuje badanie telewizora w laboratorium?",
+    "correct": true,
+    "answered": false,
+    "text": "Przepisy, do których mam dostęp, nie podają kosztu (ceny) badania telewizora w laboratorium — określają jedynie, że pomiarów i obliczeń dokonuje się przy użyciu zharmonizowanych norm lub innych wiarygodnych, dokładnych i powtarzalnych metod. Brakuje informacji o stawkach lub opłatach za takie badanie; regulacje wspominają o opłatach wyłącznie w kontekście dostępu do informacji dotyczących napraw, a nie badań laboratoryjnych.",
+    "citations": [
+      {
+        "act": "2019/2013",
+        "place": "ZAŁĄCZNIK IV > Metody pomiaru i obliczenia",
+        "quote": "Pomiarów i obliczeń do celów zapewnienia zgodności i weryfikacji zgodności z wymogami niniejszego rozporządzenia dokonuje się przy użyciu zharmonizowanych norm",
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02019R2013-20210501"
+      }
+    ],
+    "searches": [
+      "koszt badania telewizora laboratorium",
+      "badanie w laboratorium koszty opłaty",
+      "opłata za badania laboratorium akredytowane koszty badań",
+      "cena koszt testowania wyświetlacza norma zharmonizowana"
+    ],
+    "input_tokens": 19045,
+    "output_tokens": 568
+  },
+  {
+    "id": "q50",
+    "question": "Which phone brand has the best battery?",
+    "correct": true,
+    "answered": false,
+    "text": "The regulations do not rank or compare phone brands, so no brand can be identified as having the best battery. They only set minimum battery requirements: for smartphones, manufacturers must ensure devices achieve at least 800 cycles at 80 % remaining capacity, and the battery endurance must reach a minimum of 1 000 full charge cycles with at least 80 % remaining capacity where the battery is supplied only to professional repairers. Brand-specific battery performance data is missing.",
+    "citations": [
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.2. Design for reliability",
+        "quote": "Manufacturers, importers or authorised representatives shall ensure that the devices achieve at least 800 cycles at 80 % remaining capacity",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      },
+      {
+        "act": "2023/1670",
+        "place": "ANNEX II > Ecodesign requirements > B. SMARTPHONES > 1. RESOURCE EFFICIENCY REQUIREMENTS > 1.1. Design for repair and reuse > (1) Availability of spare parts",
+        "quote": "the battery endurance in cycles achieves a minimum of 1 000 full charge cycles and after 1 000 full charge cycles the battery has, in a fully charged state, a remaining capacity of at least 80 % of the rated capacity",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1670-20250620"
+      }
+    ],
+    "searches": [
+      "battery endurance mobile phone",
+      "battery capacity smartphone"
+    ],
+    "input_tokens": 4876,
+    "output_tokens": 473
+  }
+]
